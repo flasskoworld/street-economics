@@ -12,7 +12,7 @@ const anton = Anton({
 export const metadata: Metadata = {
   title: "Street Economics — Built in Public",
   description:
-    "A community-driven streetwear brand built in public. Drops are voted on, critiqued, and named by members. Access is via the Discord.",
+    "A community-driven ecosystem built in public. Gathering the next generation of thinkers, builders, & earners. Access is via the Discord.",
 };
 
 export default function RootLayout({
