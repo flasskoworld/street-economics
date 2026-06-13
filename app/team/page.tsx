@@ -9,7 +9,7 @@ import { DISCORD_INVITE, TEAM_MARQUEE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Street Economics — The Street Team",
   description:
-    "No org chart, no suits. A handful of members who got handed the keys — and a server full of people who run the place. Every face answers to the vote.",
+    "No org chart, no suits. A handful of members who got handed the keys — and a server full of people who run the place.",
 };
 
 type Member = { role: string; alias: string; image: string };
@@ -34,7 +34,6 @@ export default function TeamPage() {
             <p className="team-intro">
               No org chart, no suits. A handful of members who got handed the
               keys — and a server full of people who actually run the place.
-              Every face below answers to the vote.
             </p>
           </div>
 
@@ -72,7 +71,7 @@ export default function TeamPage() {
               COULD BE HERE
             </h2>
             <p className="recruit-text">
-              Roles get filled from inside the server. Show up in #design-crits,
+              Roles get filled from inside the server. Show up,
               ship something, get drafted.
             </p>
           </div>
